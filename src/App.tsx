@@ -87,7 +87,7 @@ function App() {
 
   return (
     <div className="todo-container">
-      <h1>Vibe Todos</h1>
+      <h1>Vibe Todos v2</h1>
       
       <form onSubmit={addTodo} className="input-group">
         <input
